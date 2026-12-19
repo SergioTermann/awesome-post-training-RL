@@ -1,7 +1,7 @@
 # Awesome Post-Training RL for LLMs
 
 [![中文](https://img.shields.io/badge/中文-版本-red)](./README.zh-CN.md)
-[![Papers](https://img.shields.io/badge/papers-55-blue)](./README.md)
+[![Papers](https://img.shields.io/badge/papers-56-blue)](./README.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 [![Topics: RLHF | DPO | GRPO](https://img.shields.io/badge/topics-RLHF%20%7C%20DPO%20%7C%20GRPO-orange)](./README.md)
@@ -30,9 +30,9 @@ A curated list of papers on **reinforcement learning post-training** for large l
 | Reasoning RL Milestones | 3 | R1-Zero, long-CoT |
 | Frontier Model Technical Reports | 3 | GLM-5, DeepSeek-V4, Kimi K3 |
 | Accepted at Top Conferences | 4 | ACL 2026, ICLR 2026 |
-| Multi-Agent RL & Self-Play | 8 | SPPO, MACPO, self-play, co-evolution |
+| Multi-Agent RL & Self-Play | 9 | SPPO, MACPO, self-play, co-evolution |
 | Agentic RL · Multi-Turn & Tool Use | 8 | ARPO, SWEET-RL, AgentGym-RL, CAPO |
-| **Total** | **55** | |
+| **Total** | **56** | |
 
 ---
 
@@ -162,6 +162,7 @@ Multi-agent self-play, debate, and co-evolution for LLM post-training and reason
   <p align="center"><img src="figures/tool_r0_framework.jpg" width="560" alt="Tool-R0 self-evolution framework"></p>
 - **[SAGE: Multi-Agent Self-Evolution for LLM Reasoning](https://arxiv.org/abs/2603.15255)** — Yulin Peng, Xinxin Zhu, Chenxing Wei, Nianbo Zeng, Leilei Wang, Ying Tiffany He, F. Richard Yu. *2026*. Four co-evolving agents (challenger, planner, solver, critic) sharing one backbone, evolved from a small seed set with a critic preventing curriculum drift.
   <p align="center"><img src="figures/sage_overview.png" width="560" alt="SAGE four-agent co-evolution"></p>
+- **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** — Haoran Lu, Luyang Fang, Wenxuan Zhong, Ping Ma. *STAI-X 2026*. Trains role-free LLM agents in a layered communication topology jointly with REINFORCE from one shared terminal reward, using per-agent LoRA adapters. · [code](https://github.com/haoranlustat/NeuroMAS)
 - **[EvoTrainer: Co-Evolving LLM Policies and Training Harnesses for Autonomous Agentic Reinforcement Learning](https://arxiv.org/abs/2606.03108)** — Guhong Chen, Yingcheng Shi, Yongbin Li, Binhua Li, Xander Xu, Hu Wei, Shiwen Ni, Min Yang, Jieping Ye. *2026*. Co-evolves LLM policies and training harnesses through empirical feedback, accumulating reusable skills.
   <p align="center"><img src="figures/evotrainer_overview.png" width="560" alt="EvoTrainer co-evolution loops"></p>
 - **[J-Zero: Unified Challenger–Solver–Judge Co-Evolution from Zero Data](https://arxiv.org/abs/2608.26582)** — Gyouk Chu, Myeongho Jeon, Eunho Yang. *2026*. Unified challenger–solver–judge co-evolution from zero data. · [code](https://github.com/GyoukChu/J-Zero)

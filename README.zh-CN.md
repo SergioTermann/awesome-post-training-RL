@@ -1,7 +1,7 @@
 # Awesome Post-Training RL for LLMs
 
 [![English](https://img.shields.io/badge/English-README-blue)](./README.md)
-[![Papers](https://img.shields.io/badge/papers-55-blue)](./README.zh-CN.md)
+[![Papers](https://img.shields.io/badge/papers-56-blue)](./README.zh-CN.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
@@ -29,9 +29,9 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
 | 推理 RL 里程碑 | 3 | R1-Zero, 长 CoT |
 | 前沿模型技术报告 | 3 | GLM-5, DeepSeek-V4, Kimi K3 |
 | 已录用顶会 | 4 | ACL 2026, ICLR 2026 |
-| 多智能体 RL 与自博弈 | 8 | SPPO, MACPO, 自博弈, 协同演化 |
+| 多智能体 RL 与自博弈 | 9 | SPPO, MACPO, 自博弈, 协同演化 |
 | 智能体 RL · 多轮交互与工具使用 | 8 | ARPO, SWEET-RL, AgentGym-RL, CAPO |
-| **合计** | **55** | |
+| **合计** | **56** | |
 
 ---
 
@@ -159,6 +159,7 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
   <p align="center"><img src="figures/tool_r0_framework.jpg" width="560" alt="Tool-R0 self-evolution framework"></p>
 - **[SAGE: Multi-Agent Self-Evolution for LLM Reasoning](https://arxiv.org/abs/2603.15255)** — Yulin Peng, Xinxin Zhu, Chenxing Wei, Nianbo Zeng, Leilei Wang, Ying Tiffany He, F. Richard Yu. *2026*. 挑战者 / 规划者 / 求解者 / 评判者四角色共享一个主干协同演化，用评判者防止课程漂移。
   <p align="center"><img src="figures/sage_overview.png" width="560" alt="SAGE four-agent co-evolution"></p>
+- **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** — Haoran Lu, Luyang Fang, Wenxuan Zhong, Ping Ma. *STAI-X 2026*. 将多智能体 LLM 系统视为可训练网络：无预设角色的智能体按分层通信拓扑交换文本，各自的 LoRA 适配器由同一个终端奖励通过 REINFORCE 联合训练。 · [code](https://github.com/haoranlustat/NeuroMAS)
 - **[EvoTrainer: Co-Evolving LLM Policies and Training Harnesses for Autonomous Agentic Reinforcement Learning](https://arxiv.org/abs/2606.03108)** — Guhong Chen, Yingcheng Shi, Yongbin Li, Binhua Li, Xander Xu, Hu Wei, Shiwen Ni, Min Yang, Jieping Ye. *2026*. 通过经验反馈协同演化 LLM 策略与训练工具链，积累可复用技能。
   <p align="center"><img src="figures/evotrainer_overview.png" width="560" alt="EvoTrainer co-evolution loops"></p>
 - **[J-Zero: Unified Challenger–Solver–Judge Co-Evolution from Zero Data](https://arxiv.org/abs/2608.26582)** — Gyouk Chu, Myeongho Jeon, Eunho Yang. *2026*. 挑战者–求解者–评判者从零数据的统一协同演化。 · [code](https://github.com/GyoukChu/J-Zero)
