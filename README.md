@@ -1,7 +1,7 @@
 # Awesome Post-Training RL for LLMs
 
 [![中文](https://img.shields.io/badge/中文-版本-red)](./README.zh-CN.md)
-[![Papers](https://img.shields.io/badge/papers-55-blue)](./README.md)
+[![Papers](https://img.shields.io/badge/papers-56-blue)](./README.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 [![Topics: RLHF | DPO | GRPO](https://img.shields.io/badge/topics-RLHF%20%7C%20DPO%20%7C%20GRPO-orange)](./README.md)
@@ -26,7 +26,7 @@ A curated list of papers on **reinforcement learning post-training** for large l
 |---|---|---|
 | Foundations of RLHF | 3 | PPO, RLAIF |
 | Preference Optimization · DPO Family | 8 | DPO, SPIN, KTO, ORPO, SimPO |
-| RL Training Frameworks · GRPO Family | 18 | GRPO, RLOO, RLVR, DAPO |
+| RL Training Frameworks · GRPO Family | 19 | GRPO, RLOO, RLVR, DAPO |
 | Reasoning RL Milestones | 3 | R1-Zero, long-CoT |
 | Frontier Model Technical Reports | 3 | GLM-5, DeepSeek-V4, Kimi K3 |
 | Accepted at Top Conferences | 4 | ACL 2026, ICLR 2026 |
@@ -108,6 +108,7 @@ Critic-free policy-gradient methods, training systems, and efficiency/stability 
   <p align="center"><img src="figures/rollout_replay_paradigms.png" width="560" alt="On-policy GRPO vs replay-based post-training paradigms"></p>
 - **[Distilled Reinforcement Learning for LLM Post-training](https://arxiv.org/abs/2607.17247)** — Chen Wang, Zhaochun Li, Jionghao Bai, Yining Zhang, Hexuan Deng, Ge Lan, Yue Wang. *2026*. Distills RL post-training signals into efficient LLM alignment.
   <p align="center"><img src="figures/distilled_rl_overview.png" width="560" alt="Distilled RL overview"></p>
+- **[Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987)** — Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette. *2026*. **TailRL** optimizes the upper reward tail instead of the mean, via a harmonic mixture of Best-of-k gradients; drop-in for the GRPO/RLOO advantage. · [code](https://github.com/Zanette-Labs/TailRL)
 
 ## 4. Reasoning RL Milestones
 

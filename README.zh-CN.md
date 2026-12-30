@@ -1,7 +1,7 @@
 # Awesome Post-Training RL for LLMs
 
 [![English](https://img.shields.io/badge/English-README-blue)](./README.md)
-[![Papers](https://img.shields.io/badge/papers-55-blue)](./README.zh-CN.md)
+[![Papers](https://img.shields.io/badge/papers-56-blue)](./README.zh-CN.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
@@ -25,7 +25,7 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
 |---|---|---|
 | RLHF 奠基 | 3 | PPO, RLAIF |
 | 偏好优化 · DPO 系 | 8 | DPO, SPIN, KTO, ORPO, SimPO |
-| RL 训练框架 · GRPO 系 | 18 | GRPO, RLOO, RLVR, DAPO |
+| RL 训练框架 · GRPO 系 | 19 | GRPO, RLOO, RLVR, DAPO |
 | 推理 RL 里程碑 | 3 | R1-Zero, 长 CoT |
 | 前沿模型技术报告 | 3 | GLM-5, DeepSeek-V4, Kimi K3 |
 | 已录用顶会 | 4 | ACL 2026, ICLR 2026 |
@@ -107,6 +107,7 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
   <p align="center"><img src="figures/rollout_replay_paradigms.png" width="560" alt="同策略 GRPO 与回放式后训练范式对比"></p>
 - **[Distilled Reinforcement Learning for LLM Post-training](https://arxiv.org/abs/2607.17247)** — Chen Wang, Zhaochun Li, Jionghao Bai, Yining Zhang, Hexuan Deng, Ge Lan, Yue Wang. *2026*. 将 RL 后训练信号蒸馏为高效的 LLM 对齐。
   <p align="center"><img src="figures/distilled_rl_overview.png" width="560" alt="Distilled RL overview"></p>
+- **[Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987)** — Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette. *2026*. **TailRL** 以奖励上尾而非均值为优化目标，梯度为 Best-of-k 梯度的调和混合；可直接替换 GRPO/RLOO 的优势估计。 · [code](https://github.com/Zanette-Labs/TailRL)
 
 ## 4. 推理 RL 里程碑（Reasoning RL Milestones）
 
