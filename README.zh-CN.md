@@ -25,13 +25,13 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
 |---|---|---|
 | RLHF 奠基 | 3 | PPO, RLAIF |
 | 偏好优化 · DPO 系 | 8 | DPO, SPIN, KTO, ORPO, SimPO |
-| RL 训练框架 · GRPO 系 | 18 | GRPO, RLOO, RLVR, DAPO |
+| RL 训练框架 · GRPO 系 | 19 | GRPO, RLOO, RLVR, DAPO |
 | 推理 RL 里程碑 | 3 | R1-Zero, 长 CoT |
 | 前沿模型技术报告 | 3 | GLM-5, DeepSeek-V4, Kimi K3 |
 | 已录用顶会 | 4 | ACL 2026, ICLR 2026 |
 | 多智能体 RL 与自博弈 | 8 | SPPO, MACPO, 自博弈, 协同演化 |
 | 智能体 RL · 多轮交互与工具使用 | 8 | ARPO, SWEET-RL, AgentGym-RL, CAPO |
-| **合计** | **55** | |
+| **合计** | **56** | |
 
 ---
 
@@ -107,6 +107,7 @@ LLM（大语言模型）**后训练强化学习**精选论文清单 —— 从 R
   <p align="center"><img src="figures/rollout_replay_paradigms.png" width="560" alt="同策略 GRPO 与回放式后训练范式对比"></p>
 - **[Distilled Reinforcement Learning for LLM Post-training](https://arxiv.org/abs/2607.17247)** — Chen Wang, Zhaochun Li, Jionghao Bai, Yining Zhang, Hexuan Deng, Ge Lan, Yue Wang. *2026*. 将 RL 后训练信号蒸馏为高效的 LLM 对齐。
   <p align="center"><img src="figures/distilled_rl_overview.png" width="560" alt="Distilled RL overview"></p>
+- **[Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization](https://arxiv.org/abs/2610.02019)** — Guangyu Yang, Jingbiao Mei, Mingsheng Sun, Jinghong Chen, Yingtong Bu, Pengda Qin, Da Chen, Bill Byrne. *NeurIPS 2026*. ATPO 为基于 GRPO 的多模态强化学习后训练引入自适应奖励机制，为部分正确的多标签预测提供奖励，并实现精确率与召回率之间的可控权衡。 · [code](https://github.com/BruceYg/ATPO)
 
 ## 4. 推理 RL 里程碑（Reasoning RL Milestones）
 
